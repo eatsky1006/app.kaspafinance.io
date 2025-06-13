@@ -1,0 +1,37 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`SwapRouter gas tests #exactInput 0 -> 1 -> 2 1`] = `172500`;
+
+exports[`SwapRouter gas tests #exactInput 0 -> 1 1`] = `107760`;
+
+exports[`SwapRouter gas tests #exactInput 0 -> 1 minimal 1`] = `98015`;
+
+exports[`SwapRouter gas tests #exactInput 0 -> WETH9 1`] = `127579`;
+
+exports[`SwapRouter gas tests #exactInput 2 trades (via router) 1`] = `188838`;
+
+exports[`SwapRouter gas tests #exactInput 3 trades (directly to sender) 1`] = `258604`;
+
+exports[`SwapRouter gas tests #exactInput WETH9 -> 0 1`] = `106084`;
+
+exports[`SwapRouter gas tests #exactInputSingle 0 -> 1 1`] = `107181`;
+
+exports[`SwapRouter gas tests #exactInputSingle 0 -> WETH9 1`] = `126994`;
+
+exports[`SwapRouter gas tests #exactInputSingle WETH9 -> 0 1`] = `105505`;
+
+exports[`SwapRouter gas tests #exactOutput 0 -> 1 -> 2 1`] = `169299`;
+
+exports[`SwapRouter gas tests #exactOutput 0 -> 1 1`] = `111780`;
+
+exports[`SwapRouter gas tests #exactOutput 0 -> WETH9 1`] = `128844`;
+
+exports[`SwapRouter gas tests #exactOutput WETH9 -> 0 1`] = `119714`;
+
+exports[`SwapRouter gas tests #exactOutputSingle 0 -> 1 1`] = `111924`;
+
+exports[`SwapRouter gas tests #exactOutputSingle 0 -> WETH9 1`] = `128988`;
+
+exports[`SwapRouter gas tests #exactOutputSingle WETH9 -> 0 1`] = `114323`;
+
+exports[`SwapRouter gas tests 3 trades (directly to sender) 1`] = `179442`;

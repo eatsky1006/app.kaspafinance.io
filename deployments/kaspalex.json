@@ -1,0 +1,12 @@
+{
+  "network": "kaspalex",
+  "factoryAddress": "0x8D47ab5aC84b2ADc2214b34394fCe71a958BE364",
+  "initCodeHash": "0xfc0195aaeadd720b52f88b53c0272378fe30a0e86e2b6f2f9ec953b575f5ec5d",
+  "deployedContracts": {
+    "weth9": "0x5C8cbE2110865332bB2Ff5B5eC8F3b7688eDbB05",
+    "nftDescriptor": "0xA3993CD46C1CAc9cc799d622D948eFF245a38d36",
+    "nonfungibleTokenPositionDescriptor": "0xFc6bE6E8a28E7965B3001B1cBEd49C79610a9477",
+    "nonfungiblePositionManager": "0x092AF4bE30b11C8C9C66dD0dd23599c3D11d3E18",
+    "swapRouter": "0xa49453Fa549669454B18c331DE3C724086B07119"
+  }
+}

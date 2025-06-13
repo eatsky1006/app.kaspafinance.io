@@ -1,0 +1,8 @@
+{
+  "network": "kasplex",
+  "factoryAddress": "0x8D47ab5aC84b2ADc2214b34394fCe71a958BE364",
+  "weth9Address": "0x349539963435bFBfC5B5BF769Bf3Fc4EC72bd854",
+  "deployedContracts": {
+    "quoterV2": "0x63046062a20831c28cACa7241856DC1a41AB8fa5"
+  }
+}
